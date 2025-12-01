@@ -1,0 +1,404 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\enums\\accounttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\enums\\accounttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\enums\\transactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\enums\\transactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\models\\contapoupanca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\models\\contapoupanca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\services\\bankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\services\\bankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\dtos\\openaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\dtos\\openaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\services\\ibankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\services\\ibankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\dtos\\createclientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\dtos\\createclientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\bankdevtrail.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\bankdevtrail.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|c:\\users\\lulub\\source\\repos\\bankdevtrail\\bankdevtrail\\middleware\\handlemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF79CC-C4CF-4359-BA70-223F62B97A19}|BankDevTrail\\BankDevTrail.csproj|solutionrelative:bankdevtrail\\middleware\\handlemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Program.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Program.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Program.cs",
+              "RelativeToolTip": "BankDevTrail\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T06:25:13.722Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ContaPoupanca.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Models\\ContaPoupanca.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Models\\ContaPoupanca.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Models\\ContaPoupanca.cs",
+              "RelativeToolTip": "BankDevTrail\\Models\\ContaPoupanca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T02:48:05.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Models\\Transaction.cs",
+              "RelativeToolTip": "BankDevTrail\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T02:00:47.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Models\\Client.cs",
+              "RelativeToolTip": "BankDevTrail\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T02:00:00.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Models\\Account.cs",
+              "RelativeToolTip": "BankDevTrail\\Models\\Account.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T01:59:14.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "BankDevTrail\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowAMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T00:30:13.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\DTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "BankDevTrail\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T00:29:34.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\appsettings.json",
+              "RelativeDocumentMoniker": "BankDevTrail\\appsettings.json",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\appsettings.json",
+              "RelativeToolTip": "BankDevTrail\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-30T23:27:57.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BankDevTrail.csproj",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\BankDevTrail.csproj",
+              "RelativeDocumentMoniker": "BankDevTrail\\BankDevTrail.csproj",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\BankDevTrail.csproj",
+              "RelativeToolTip": "BankDevTrail\\BankDevTrail.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T21:39:33.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "BankDevTrail\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwAgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:20:59.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Services\\TokenService.cs",
+              "RelativeToolTip": "BankDevTrail\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAoAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:08:23.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OpenAccountDto.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\DTOs\\OpenAccountDto.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\DTOs\\OpenAccountDto.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\DTOs\\OpenAccountDto.cs",
+              "RelativeToolTip": "BankDevTrail\\DTOs\\OpenAccountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T06:33:06.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateClientDto.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\DTOs\\CreateClientDto.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\DTOs\\CreateClientDto.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\DTOs\\CreateClientDto.cs",
+              "RelativeToolTip": "BankDevTrail\\DTOs\\CreateClientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T06:33:02.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransactionType.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Enums\\TransactionType.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Enums\\TransactionType.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Enums\\TransactionType.cs",
+              "RelativeToolTip": "BankDevTrail\\Enums\\TransactionType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:39:48.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Controllers\\AccountsController.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "BankDevTrail\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBwAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:15:02.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClientsController.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Controllers\\ClientsController.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Controllers\\ClientsController.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Controllers\\ClientsController.cs",
+              "RelativeToolTip": "BankDevTrail\\Controllers\\ClientsController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAowCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:29:59.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "BankDevTrail\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:18:08.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "BankDevTrail\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:26:21.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountType.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Enums\\AccountType.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Enums\\AccountType.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Enums\\AccountType.cs",
+              "RelativeToolTip": "BankDevTrail\\Enums\\AccountType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:40:52.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IBankService.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Services\\IBankService.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Services\\IBankService.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Services\\IBankService.cs",
+              "RelativeToolTip": "BankDevTrail\\Services\\IBankService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:23:44.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BankService.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Services\\BankService.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Services\\BankService.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Services\\BankService.cs",
+              "RelativeToolTip": "BankDevTrail\\Services\\BankService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAA9wAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T08:14:13.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HandleMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Middleware\\HandleMiddleware.cs",
+              "RelativeDocumentMoniker": "BankDevTrail\\Middleware\\HandleMiddleware.cs",
+              "ToolTip": "C:\\Users\\lulub\\source\\repos\\BankDevTrail\\BankDevTrail\\Middleware\\HandleMiddleware.cs",
+              "RelativeToolTip": "BankDevTrail\\Middleware\\HandleMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:33:24.571Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

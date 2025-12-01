@@ -1,0 +1,6 @@
+@BankDevTrail_HostAddress = http://localhost:5208
+
+GET {{BankDevTrail_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
