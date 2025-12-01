@@ -1,131 +1,46 @@
-BankDevTrail - Core Banking API
+# BankDevTrail 
 
-Versão: 1.0.0
-Framework: .NET 9
-Arquitetura: N-Tier (Camadas)
-Segurança: JWT + ASP.NET Core Identity
+## Visão Geral do Projeto
 
-1. Visão Geral do Projeto
+O **BankDevTrail** é uma API RESTful de alta performance desenvolvida em **.NET 9** que simula as operações centrais de um Banco Digital. O projeto foi concebido com foco em **integridade transacional (ACID)**, segurança robusta e escalabilidade, utilizando padrões de projeto modernos para garantir um sistema manutenível e pronto para a evolução do mercado financeiro.
 
-O BankDevTrail é uma API RESTful de alta performance que simula as operações centrais de um Banco Digital. O sistema foi projetado para garantir a integridade transacional (ACID), segurança de dados sensíveis e escalabilidade através de padrões de projeto modernos.
+## 2. Arquitetura e Padrões de Projeto
 
-Principais Funcionalidades
+O BankDevTrail adota a **Arquitetura em Camadas (N-Tier)** estrita, um modelo que garante a **Separação de Responsabilidades (SoC)** e o **Baixo Acoplamento** entre os componentes.
 
-Gestão de Identidade: Cadastro e Login seguro com Criptografia e JWT.
+### 2.1. Estrutura em Camadas
 
-Gestão de Contas: Abertura de Contas Correntes e Poupança (Polimorfismo).
+| Camada | Responsabilidade Principal | Componentes Chave |
+| :--- | :--- | :--- |
+| **Presentation (Controllers)** | Receber requisições HTTP e validar DTOs. | `AccountsController`, `ClientsController`. |
+| **Service (Business Logic)** | Implementar as regras de negócio e orquestrar operações atômicas. | `BankService`, `TokenService`. |
+| **Domain (Core)** | Definir Entidades, Interfaces e Regras de Negócio. | `Account`, `Client`, `IBankService`, `IAccountRepository`. |
+| **Infrastructure (Data)** | Implementar o acesso a dados (Persistência). | `AccountRepositoryEF`, `AppDbContext`. |
 
-Transações: Depósitos, Saques e Transferências entre contas.
+### 2.2. Design Patterns Aplicados
 
-Ledger Imutável: Histórico de transações auditável.
+*   **Dependency Injection (DI):** Utiliza o container nativo do .NET para injetar dependências (Serviços e Repositórios) via construtor, promovendo o **Inversion of Control (IoC)** e facilitando a testabilidade.
+*   **Repository Pattern:** Abstrai a camada de persistência. O `BankService` interage apenas com a interface `IAccountRepository`, desconhecendo a implementação subjacente (SQL Server via EF Core).
+*   **Strategy Pattern:** Implementado para o cálculo de taxas de transferência. A interface `IFeeCalculator` permite que diferentes estratégias de cobrança (`StandardFeeCalculator` com 0.5%) sejam injetadas e trocadas em tempo de execução, sem a necessidade de modificar o código central de transferência.
 
-Inovação: Aplicação de taxas dinâmicas via Strategy Pattern.
+## 3. Segurança e Identidade
 
-2. Arquitetura e Padrões de Projeto
+A segurança é um pilar fundamental, construída sobre o ecossistema ASP.NET Core:
 
-O projeto segue a Arquitetura em Camadas (Layered Architecture) para garantir a Separação de Responsabilidades (SoC).
+*   **ASP.NET Core Identity:** Gerencia a base de usuários (`AspNetUsers`), roles e o processo de *hashing* de senhas.
+*   **JWT (JSON Web Token):** Utilizado para autenticação *stateless*. Após o login, o usuário recebe um token assinado que contém suas *Claims* (ID, Nome, Role), que é validado em cada requisição subsequente.
+*   **Authorization Policies:** Rotas sensíveis são protegidas por atributos como `[Authorize]` e `[Authorize(Roles = "Client")]`, garantindo que apenas usuários autenticados e com a permissão correta acessem os recursos bancários.
 
-2.1. Camadas do Sistema
+## 4. Modelo de Dados e Persistência
 
-Presentation Layer (Controllers): * Responsável por receber requisições HTTP e validar DTOs.
+O projeto utiliza **SQL Server** como banco de dados, gerenciado pelo **Entity Framework Core (Code-First)**.
 
-Não contém regras de negócio.
+*   **Accounts:** A tabela de contas utiliza a estratégia **Table Per Hierarchy (TPH)**, onde `ContaCorrente` e `ContaPoupanca` são armazenadas na mesma tabela, diferenciadas por uma coluna `Discriminator`. Isso simplifica consultas e o polimorfismo em C#.
+*   **Transactions:** Possui um relacionamento de auto-referência lógica (Origem -> Destino) e utiliza `Enum` para mapear tipos de transação (Depósito, Saque, Transferência, Taxa).
 
-Ex: AccountsController, ClientsController.
+*   ## 5. Engenharia de Qualidade (Testes) 🧪
 
-Service Layer (Business Logic):
+O projeto possui uma suíte de testes robusta (`BankDevTrail.Tests`) para garantir a qualidade e a regressão:
 
-Onde as regras de negócio residem (ex: "Tem saldo?", "Calcula Taxa").
-
-Orquestra as operações atômicas.
-
-Ex: BankService, TokenService.
-
-Domain Layer (Core):
-
-Contém as Entidades (Account, Client) e Interfaces (IBankService).
-
-Independente de tecnologias externas.
-
-Infrastructure Layer (Data):
-
-Implementação do acesso a dados com Entity Framework Core.
-
-Ex: AccountRepositoryEF, AppDbContext.
-
-2.2. Design Patterns Aplicados
-
-Dependency Injection (DI): Utilizamos o container nativo do .NET para injetar repositórios e serviços, garantindo baixo acoplamento e testabilidade.
-
-Repository Pattern: Abstração da camada de dados. O BankService não sabe que existe um SQL Server, ele apenas conversa com a interface IAccountRepository.
-
-Strategy Pattern (Destaque ): * Utilizado para o cálculo de taxas de transferência.
-
-Interface: IFeeCalculator.
-
-Implementação: StandardFeeCalculator (0.5%).
-
-Benefício: Permite mudar a regra de cobrança sem alterar o código da transferência.
-
-3. Segurança e Identidade 
-
-A segurança foi construída sobre três pilares:
-
-ASP.NET Core Identity: Gerencia a tabela de usuários (AspNetUsers), roles e hash de senhas.
-
-JWT (JSON Web Token): Autenticação Stateless. O usuário faz login e recebe um Token assinado digitalmente contendo suas Claims (ID, Nome, Role).
-
-Authorization Policies:
-
-[Authorize]: Protege rotas sensíveis.
-
-[Authorize(Roles = "Client")]: Garante que apenas clientes acessem dados bancários.
-
-4. Modelo de Dados (Database) 🗄️
-
-O banco de dados é SQL Server, gerenciado via Entity Framework Core (Code-First).
-
-Entidades Principais
-
-Clients: Dados cadastrais do correntista.
-
-Accounts: Tabela única utilizando a estratégia TPH (Table Per Hierarchy).
-
-Coluna Discriminator: Define se é "ContaCorrente" ou "ContaPoupanca".
-
-Transactions: Registro histórico.
-
-Relacionamento de Auto-Referência lógica (Origem -> Destino).
-
-Tipos mapeados via Enum (1=Depósito, 2=Saque, 3=Transferência, 4=Taxa).
-
-5. Estrutura do Projeto (Pacotes)
-
-BankDevTrail/
-├── Controllers/       # Endpoints da API (A entrada)
-├── DTOs/              # Objetos de Transferência de Dados (Contratos JSON)
-├── Data/              # Contexto do Banco (AppDbContext)
-├── Models/            # Classes do Domínio (Client, Account, Transaction)
-├── Repositories/      # Acesso ao Banco (EF Core implementations)
-│   └── Interfaces/    # Contratos dos Repositórios
-├── Services/          # Lógica de Negócio
-│   ├── Interfaces/    # Contratos dos Serviços
-│   └── Strategies/    # Regras de Taxas (Strategy Pattern)
-└── Program.cs         # Configuração de DI, Pipeline e Middleware
-
-
-6. Engenharia de Qualidade (Testes) 🧪
-
-O projeto inclui uma suíte de testes robusta (BankDevTrail.Tests):
-
-Testes de Unidade (xUnit + Moq):
-
-Focam na lógica do BankService.
-
-Utilizam Mocks para simular o banco de dados.
-
-Validam se a taxa de 0.5% é debitada corretamente e se o saldo é validado.
-
-Testes de Integração (InMemory DB):
-
-Validam se os Repositórios conseguem salvar e recuperar dados corretamente usando o Entity Framework.
+*   **Testes de Unidade (xUnit + Moq):** Focam exclusivamente na lógica do `BankService`. Utilizam **Mocks** para simular o `IAccountRepository`, garantindo que o teste seja rápido e avalie apenas a regra de negócio (ex: validação de saldo e cálculo de taxa de 0.5%).
+*   **Testes de Integração (InMemory DB):** Validam o ciclo de vida completo da persistência. Utilizam um banco de dados **InMemory** para verificar se os Repositórios e o Entity Framework estão salvando e recuperando dados corretamente, incluindo as restrições do modelo.
